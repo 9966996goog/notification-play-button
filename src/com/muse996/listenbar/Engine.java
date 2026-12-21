@@ -312,12 +312,7 @@ public class Engine {
             } else if (lastLandscape != landscape) {
                 if (prefs().getBoolean("overlay_split_position", true)
                         && overlayParams != null && overlayView != null) {
-                    String oldSuffix = lastLandscape ? "_landscape" : "_portrait";
                     String newSuffix = landscape ? "_landscape" : "_portrait";
-                    prefs().edit()
-                            .putInt("overlay_x" + oldSuffix, overlayParams.x)
-                            .putInt("overlay_y" + oldSuffix, overlayParams.y)
-                            .apply();
                     overlayParams.x = prefs().getInt("overlay_x" + newSuffix, overlayParams.x);
                     overlayParams.y = prefs().getInt("overlay_y" + newSuffix, overlayParams.y);
                     try {

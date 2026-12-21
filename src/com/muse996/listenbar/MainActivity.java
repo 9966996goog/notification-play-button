@@ -71,10 +71,10 @@ public class MainActivity extends Activity {
                 ScrollView.LayoutParams.MATCH_PARENT,
                 ScrollView.LayoutParams.WRAP_CONTENT));
 
-        TextView title = text("通知栏播放键", 30, "#FFFFFF", true);
+        TextView title = text("通知栏播放键特别版", 30, "#FFFFFF", true);
         root.addView(title);
 
-        TextView version = text("v0.47", 14, "#9CA3AF", false);
+        TextView version = text("v0.49", 14, "#9CA3AF", false);
         version.setPadding(0, dp(6), 0, dp(24));
         root.addView(version);
 
@@ -404,7 +404,7 @@ public class MainActivity extends Activity {
         try {
             Intent intent = new Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS);
             startActivity(intent);
-            Toast.makeText(this, "找到「通知栏播放键」，把开关打开", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "找到「通知栏播放键特别版」，把开关打开", Toast.LENGTH_LONG).show();
         } catch (Exception e) {
             Toast.makeText(this, "打不开这个设置页", Toast.LENGTH_SHORT).show();
         }
